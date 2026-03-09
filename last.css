@@ -31,7 +31,6 @@ body {
 .header i {
     font-size: 3rem;
     padding-left: 93%;
-    position: fixed;
     color: gray;
 }
 
